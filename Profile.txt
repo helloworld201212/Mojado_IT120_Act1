@@ -1,0 +1,13 @@
+First Name: Rica Gin
+Middle Name: A.
+Last Name: Mojado
+Gender: Female
+Age: 20
+Birthday: June 22, 2005
+Contacts: 09388874302
+Birth of Place: Dasmarinas, Cavite
+Religion: UCCP
+Father's Name: Ricardo B. Mojado
+Occupation: Farmer
+Mother's Name: Gina A. Mojado
+Occupation: Chairperson
